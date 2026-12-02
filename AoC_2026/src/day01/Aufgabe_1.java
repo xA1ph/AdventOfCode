@@ -14,7 +14,7 @@ import java.util.stream.Stream;
 
 public class Aufgabe_1 {
 
-	private static Path path = Path.of("src/day01/Task01.txt");
+	private static Path path = Path.of("src/day01/Task.txt");
 	private static List<String> inputList = new ArrayList<>();
 
 	public static void main(String[] args) {
